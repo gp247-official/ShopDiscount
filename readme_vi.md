@@ -1,10 +1,10 @@
 > 🌐 **Ngôn ngữ:** 🇻🇳 Tiếng Việt (hiện tại) · [🇬🇧 English](./readme.md) · [🇯🇵 日本語](./readme_ja.md)
 
-# ShopDiscount — Plugin mã giảm giá (Coupon) cho GP247 / S-Cart
+# ShopDiscount — Plugin mã giảm giá (Coupon) cho S-Cart
 
 ## Giới thiệu
 ShopDiscount là plugin giúp bạn tạo và quản lý **mã giảm giá (coupon)** cho website bán hàng chạy trên
-GP247 / S-Cart 3.0. Người quản trị tạo các mã giảm giá; khách hàng nhập mã ở **bước thanh toán** để được
+S-Cart 3.0. Người quản trị tạo các mã giảm giá; khách hàng nhập mã ở **bước thanh toán** để được
 giảm tiền cho đơn hàng. Tài liệu này dành cho chủ shop và người quản trị (không cần rành lập trình): đọc
 xong bạn sẽ biết cách cài, tạo mã giảm giá, và hiểu khách dùng mã như thế nào.
 

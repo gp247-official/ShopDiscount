@@ -1,10 +1,10 @@
 > 🌐 **Language:** [🇻🇳 Tiếng Việt](./readme_vi.md) · 🇬🇧 English (current) · [🇯🇵 日本語](./readme_ja.md)
 
-# ShopDiscount — Coupon / Discount plugin for GP247 / S-Cart
+# ShopDiscount — Coupon / Discount plugin for S-Cart
 
 ## Introduction
 ShopDiscount is a plugin that lets you create and manage **discount codes (coupons)** for an online store
-running on GP247 / S-Cart 3.0. An administrator creates the discount codes; customers enter a code at the
+running on S-Cart 3.0. An administrator creates the discount codes; customers enter a code at the
 **checkout step** to get money off their order. This document is written for shop owners and admins (no
 coding required): by the end you will know how to install it, create discount codes, and understand how
 customers use them.
